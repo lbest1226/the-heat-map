@@ -9,8 +9,8 @@ export const HERO_IMAGE = IMG.wing;
 export const SCORCHED_BG = IMG.scorched;
 
 const PHOTOS = {
-  princes1: "https://lh3.googleusercontent.com/grass-cs/AABkmLeO3_6IH8YVgDFuljQDtcKeBMCbh17SfBVyi42Yk-P_1jfbQLnAuPIlBGZ2CxDQpUQ5paupO8mG26TSyZjGG2QKIHCTZk5S-sEzFCo861JfESAZk7ILuDOP1_iXEVo1JZKwQqaV=s680-w680-h510-rw",
-  princes2: "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9RpiwIcsvxnV_DhqknbOt4UZLgb_omyhEDQUZRBpxymdMJkLIMNhf7gVb0-fbEHsZPaNQOPuN8TO6AsU-7Pu5PNaFZJt0mRDSMIo9Vqj4szgwXycvjDtZRumjHNU5QSSwz60An3l9LEIC19=s680-w680-h510-rw",
+  princes1: "https://media.base44.com/images/public/6a4ff623bcb54a9328faff16/3460000705ec0f8e86778b7a1ab0e3b2_generated_image.png",
+  princes2: "https://media.base44.com/images/public/6a4ff623bcb54a9328faff16/98d59bdcf5457e5454a9b873c538eb6f_generated_image.png",
   hattie1: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSzXoR1XDxTm4ta_Ii9ug2dTpYQ_AFPIAsUya0HWZvJGghw6O7Wc28Y4qE&s=10",
   hattie2: "https://cdn.prod.website-files.com/643d59ec34f67a709d4fb759/66180b51f2871a08e21ab627_HBS-Web-AboutUs-FoodHero.jpg",
   lillys1: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRIIGLQ1_p7mHEA34aAUVaME3xT5y_plAAKoEDsO2Uhu47vllXN1zpOtVG8&s=10",

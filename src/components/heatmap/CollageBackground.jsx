@@ -15,7 +15,11 @@ export default function CollageBackground({ images }) {
               className="w-full h-full object-cover"
               style={{ filter: "saturate(0.95) contrast(1.05)" }}
               onError={(e) => {
-                e.currentTarget.style.display = "none";
+                const img = e.currentTarget;
+                if (!img.dataset.fallback && tiles[0]) {
+                  img.dataset.fallback = "1";
+                  img.src = tiles[0];
+                }
               }}
             />
           </div>
